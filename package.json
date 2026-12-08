@@ -30,8 +30,9 @@
     "postcss@<8.5.10": ">=8.5.10",
     "brace-expansion": "5.0.12",
     "svgo": "4.1.0",
-    "tar": "7.5.21",
+    "tar": "7.5.24",
     "devalue": "5.9.3",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.10",
+    "cross-spawn": "^7.1.0"
   }
 }
